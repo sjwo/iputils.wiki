@@ -1,0 +1,1 @@
+I forked _iputils_ to standardize the precision with which _ping_ reports response times. This was useful during validation and characterization of the testbed I used for my MS thesis research.
